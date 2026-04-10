@@ -2,26 +2,46 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ---------- Light theme — Green Productivity ---------- */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f0fdf4;
+  --foreground: #052e16;
+  --card: #ffffff;
+  --card-foreground: #052e16;
+  --border: #bbf7d0;
+  --muted: #dcfce7;
+  --muted-foreground: #4d7c5a;
+  --accent: #22c55e;
+  --accent-foreground: #ffffff;
+  --sidebar: #ffffff;
+  --gradient-from: #16a34a;
+  --gradient-to: #15803d;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* ---------- Dark theme — Dark Slate with Green Accents ---------- */
+.dark {
+  --background: #0f172a;
+  --foreground: #f1f5f9;
+  --card: #1e293b;
+  --card-foreground: #f1f5f9;
+  --border: #1e3a2f;
+  --muted: #1e293b;
+  --muted-foreground: #86efac;
+  --accent: #22c55e;
+  --accent-foreground: #ffffff;
+  --sidebar: #1e293b;
+  --gradient-from: #166534;
+  --gradient-to: #14532d;
 }
 
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
 }
 
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
-  }
+/* Smooth transitions on theme switch */
+* {
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.15s ease;
 }
+

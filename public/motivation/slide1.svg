@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#16a34a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#15803d;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="300" fill="url(#g1)" rx="0"/>
+  <text x="400" y="120" font-family="system-ui, sans-serif" font-size="42" font-weight="bold" fill="white" text-anchor="middle" opacity="0.95">Success is the sum of</text>
+  <text x="400" y="170" font-family="system-ui, sans-serif" font-size="42" font-weight="bold" fill="white" text-anchor="middle" opacity="0.95">small efforts, repeated.</text>
+  <text x="400" y="230" font-family="system-ui, sans-serif" font-size="20" fill="white" text-anchor="middle" opacity="0.75">— Robert Collier</text>
+  <circle cx="50" cy="50" r="80" fill="white" opacity="0.05"/>
+  <circle cx="750" cy="250" r="100" fill="white" opacity="0.05"/>
+</svg>
